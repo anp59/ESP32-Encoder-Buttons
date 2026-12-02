@@ -1,4 +1,4 @@
-#(Noch) eine Arduino/ESP32 Bibliothek zur Abfrage von Tasten und Drehencodern, welche die Familie der ESP32 MCU's unterstützt.
+# (Noch) eine Arduino/ESP32 Bibliothek zur Abfrage von Tasten und Drehencodern, welche die Familie der ESP32 MCU's unterstützt.
 
 Die Programmlogik basiert auf einer Idee von Peter Dannegger (https://www.mikrocontroller.net/articles/Entprellung#Debounce-Makro_von_Peter_Dannegger). 
 Die Tasten- und Encoderabfrage inklusive das Entprellen der Eingänge erfolgt Interrupt-gesteuert, 
@@ -13,7 +13,7 @@ Für Encoder lassen sich der Wertebereich und der Startwert festlegen. Es werden
 
 
 
-#(Yet another) Arduino/ESP32 library for reading buttons and rotary encoders, which supports the ESP32 MCU family.
+# (Yet another) Arduino/ESP32 library for reading buttons and rotary encoders, which supports the ESP32 MCU family.
 
 The program logic is based on an idea by Peter Dannegger (https://www.mikrocontroller.net/articles/Entprellung#Debounce-Makro_von_Peter_Dannegger).
 Button and encoder polling, including debouncing of the inputs, is interrupt-driven;
