@@ -1,0 +1,45 @@
+#######################################
+# Syntax Coloring Map ESP32-Encoder-Buttons
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+EncBtn	KEYWORD1
+Button	KEYWORD1
+Encoder	KEYWORD1
+ButtonGroup	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+begin	KEYWORD2
+end	KEYWORD2
+pressed	KEYWORD2
+state	KEYWORD2
+released	KEYWORD2
+shortPressed	KEYWORD2
+longPressed	KEYWORD2
+repeated	KEYWORD2
+pressedAndRepeat	KEYWORD2
+longPressedAndRepeat	KEYWORD2
+doublePressed	KEYWORD2
+setDblClk	KEYWORD2
+setRepeat	KEYWORD2
+getDebugInfo	KEYWORD2
+getButtonMask	KEYWORD2
+readDelta	KEYWORD2
+readValue	KEYWORD2
+getValue	KEYWORD2
+setValue	KEYWORD2
+setLimits	KEYWORD2
+
+######################################
+# Constants (LITERAL1)
+#######################################
+ACTIVE_LOW	LITERAL1
+ACTIVE_HIGH	LITERAL1
+ENC_BTN_NO_DBL_CLICK	LITERAL1
+ENC_BTN_SLOW_DBL_CLICK	LITERAL1
+
