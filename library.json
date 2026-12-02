@@ -1,0 +1,25 @@
+{
+  "name": "esp32_enc_btn",
+  "version": "1.0.0",
+  "description": "An Arduino ESP32xx library for reading button and rotary encoder inputs",
+  "keywords": [
+    "button", "buttomgroup", "rotary", " encoder", "debounce", "gpio", "input", "timer", "interrupt", "press", "release", "doublclick", "long", "repeat"
+  ], 
+
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anp59/ESP32-Encoder-Buttons.git"
+  },
+  "authors": [
+    {
+      "name": "Andreas Pachali",
+      "email": "andreas.pachali@t-online.de",
+      "maintainer": true,
+      "url": null
+    }
+  ],
+  "license": "MIT",
+  "dependencies": {},
+  "frameworks": ["arduino"],
+  "platforms": "espressif32"
+}
