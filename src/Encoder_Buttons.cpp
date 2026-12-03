@@ -322,7 +322,7 @@ void IRAM_ATTR EncBtn::on_timer()
 
 void EncBtn::begin() {
     if ( timer == NULL ) {
-    #if ESP_IDF_VERSION_MAJOR == 5      // arduino V3...
+    #if ESP_IDF_VERSION_MAJOR >= 5      // arduino V3...
         timer = timerBegin(1000000);    // hardware timer every 1us
         timerAttachInterrupt(timer, &EncBtn::on_timer);
         timerAlarm(timer, TIMER_TICK * 1000, true, 0);   // timer interval (1 ms)
