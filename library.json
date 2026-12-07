@@ -1,5 +1,5 @@
 {
-  "name": "esp32_enc_btn",
+  "name": "ESP32-Encoder-Buttons",
   "version": "1.0.0",
   "description": "An Arduino ESP32xx library for reading button and rotary encoder inputs",
   "keywords": [
