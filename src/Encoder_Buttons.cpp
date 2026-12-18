@@ -330,7 +330,7 @@ void EncBtn::begin() {
     #else
         timer = timerBegin(0, 80, true);	// Divider 80 --> ESP32 clock is 80 MHz --> hardware timer every 1us
         timerAttachInterrupt(timer, &EncBtn::on_timer, false);
-        timerAlarmWrite(timer, TIMER_ENC * 1000, true);	    // timer interval (1 ms)
+        timerAlarmWrite(timer, TIMER_TICK * 1000, true);	    // timer interval (1 ms)
         delay(0);
         timerAlarmEnable(timer);
     #endif
