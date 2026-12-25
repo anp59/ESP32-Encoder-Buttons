@@ -1,6 +1,6 @@
 {
   "name": "ESP32-Encoder-Buttons",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "An Arduino ESP32xx library for reading button and rotary encoder inputs",
   "keywords": [
     "button", "buttomgroup", "rotary", " encoder", "debounce", "gpio", "input", "timer", "interrupt", "press", "release", "doublclick", "long", "repeat"
